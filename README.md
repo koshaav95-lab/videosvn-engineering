@@ -15,3 +15,15 @@
 8. [Как разбить периметр 890 метров на участки](guides/perimeter.md)
 9. [Как принять монтаж видеонаблюдения у подрядчика](guides/accept.md)
 10. [Как сравнить две сметы на видеонаблюдение](guides/estimate.md)
+
+
+## Для частного дома
+
+[Калькуляторы Videosvn.ru](https://videosvn.ru/engineering/#tools) · [Три объекта с расчётами и фотографиями](https://videosvn.ru/engineering/practice.html)
+
+Статьи Александра Кошалко в Дзене и инструкции к ним
+
+- [Сколько стоят четыре камеры для дома](https://dzen.ru/a/aycEXqznIEyYvvkP) · [Сравнение смет](guides/estimate.md)
+- [Как выбрать камеру для двора и калитки](https://dzen.ru/a/aycILFx6Cysfh0xR) · [Угол обзора](guides/view.md)
+- [Как вести запись на даче без интернета](https://dzen.ru/a/aycJQp-0nmwnhpvx) · [Расчёт архива](guides/archive.md)
+- [Как открывать калитку и ворота с телефона](https://dzen.ru/a/aycKIFKbug7RlnJu) · [Камера у ворот](guides/plate.md)
