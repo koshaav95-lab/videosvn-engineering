@@ -27,3 +27,4 @@
 - [Как выбрать камеру для двора и калитки](https://dzen.ru/a/aycILFx6Cysfh0xR) · [Угол обзора](guides/view.md)
 - [Как вести запись на даче без интернета](https://dzen.ru/a/aycJQp-0nmwnhpvx) · [Расчёт архива](guides/archive.md)
 - [Как открывать калитку и ворота с телефона](https://dzen.ru/a/aycKIFKbug7RlnJu) · [Камера у ворот](guides/plate.md)
+- [Как открывать ворота по номеру автомобиля без пульта и телефона](https://dzen.ru/a/aycKv_2ZazYwUlTz) · [Проверка распознавания номеров](guides/plate.md)
