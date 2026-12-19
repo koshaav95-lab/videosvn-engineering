@@ -1,5 +1,5 @@
 # Videosvn Engineering
-Практические инструкции по IP-видеонаблюдению. [Videosvn.ru](https://videosvn.ru/) · Москва и Московская область.
+Практические инструкции по IP-видеонаблюдению. [Videosvn.ru](https://videosvn.ru/?utm_source=github&utm_medium=referral&utm_campaign=readme) · Москва и Московская область.
 
 ## Как пользоваться
 Скачайте репозиторий и откройте [engineering/index.html](engineering/index.html) в браузере. Внутри три локальных калькулятора — архив, PoE и сеть. [Формулы на JavaScript](engineering/calc.js). Проверка через Node.js — `node test.cjs`. Примеры учебные. Проверяйте паспортные данные и измерения на объекте.
@@ -19,7 +19,7 @@
 
 ## Для частного дома
 
-[Калькуляторы Videosvn.ru](https://videosvn.ru/engineering/#tools) · [Три объекта с расчётами и фотографиями](https://videosvn.ru/engineering/practice.html)
+[Калькуляторы Videosvn.ru](https://videosvn.ru/engineering/?utm_source=github&utm_medium=referral&utm_campaign=tools#tools) · [Три объекта с расчётами и фотографиями](https://videosvn.ru/engineering/practice.html?utm_source=github&utm_medium=referral&utm_campaign=practice)
 
 Статьи Александра Кошалко в Дзене и инструкции к ним
 
